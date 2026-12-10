@@ -72,7 +72,7 @@ Nextcloud is an open-source, self-hosted productivity platform offering file syn
 
 Everything profiled for Nextcloud is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nextcloud/](https://apis.io/providers/nextcloud/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (88)
 
 - [Nextcloud OCS API](https://apis.io/apis/nextcloud/ocs-api/) — Open Collaboration Services REST API for managing shares, users, groups, capabilities, status, notifications, activities, and other Nextcloud server…
 - [Nextcloud WebDAV API](https://apis.io/apis/nextcloud/webdav-api/) — WebDAV interface for files, folders, chunked uploads, trashbin, versions, comments, and search on a Nextcloud server. Provides the primary file-sync…
@@ -80,6 +80,88 @@ Everything profiled for Nextcloud is published on APIs.io rather than in this re
 - [Nextcloud Capabilities API](https://apis.io/apis/nextcloud/nextcloud-capabilities-api/) — The Capabilities API from Nextcloud — 1 operation(s) for capabilities.
 - [Nextcloud DAV API](https://apis.io/apis/nextcloud/nextcloud-dav-api/) — The DAV API from Nextcloud — 1 operation(s) for dav.
 - [Nextcloud Users API](https://apis.io/apis/nextcloud/nextcloud-users-api/) — The Users API from Nextcloud — 2 operation(s) for users.
+- [Nextcloud Appstore/api API](https://apis.io/apis/nextcloud/nextcloud-appstore-api-api/) — The appstore/api API from Nextcloud, for appstore/api.
+- [Nextcloud Cloud Federation Api/request Handler API](https://apis.io/apis/nextcloud/nextcloud-cloud-federation-api-request-handler-api/) — Open-Cloud-Mesh-API
+- [Nextcloud Core API](https://apis.io/apis/nextcloud/nextcloud-core-api/) — The core API from Nextcloud, for core.
+- [Nextcloud Core/app Password API](https://apis.io/apis/nextcloud/nextcloud-core-app-password-api/) — The core/app_password API from Nextcloud, for core/app_password.
+- [Nextcloud Core/auto Complete API](https://apis.io/apis/nextcloud/nextcloud-core-auto-complete-api/) — The core/auto_complete API from Nextcloud, for core/auto_complete.
+- [Nextcloud Core/avatar API](https://apis.io/apis/nextcloud/nextcloud-core-avatar-api/) — Class AvatarController
+- [Nextcloud Core/client Flow Login V2 API](https://apis.io/apis/nextcloud/nextcloud-core-client-flow-login-v2-api/) — The core/client_flow_login_v2 API from Nextcloud, for core/client_flow_login_v2.
+- [Nextcloud Core/collaboration Resources API](https://apis.io/apis/nextcloud/nextcloud-core-collaboration-resources-api/) — The core/collaboration_resources API from Nextcloud, for core/collaboration_resources.
+- [Nextcloud Core/csrf Token API](https://apis.io/apis/nextcloud/nextcloud-core-csrf-token-api/) — The core/csrf_token API from Nextcloud, for core/csrf_token.
+- [Nextcloud Core/guest Avatar API](https://apis.io/apis/nextcloud/nextcloud-core-guest-avatar-api/) — This controller handles guest avatar requests.
+- [Nextcloud Core/hover Card API](https://apis.io/apis/nextcloud/nextcloud-core-hover-card-api/) — The core/hover_card API from Nextcloud, for core/hover_card.
+- [Nextcloud Core/login API](https://apis.io/apis/nextcloud/nextcloud-core-login-api/) — The core/login API from Nextcloud, for core/login.
+- [Nextcloud Core/navigation API](https://apis.io/apis/nextcloud/nextcloud-core-navigation-api/) — The core/navigation API from Nextcloud, for core/navigation.
+- [Nextcloud Core/ocm API](https://apis.io/apis/nextcloud/nextcloud-core-ocm-api/) — Controller about the endpoint /ocm-provider/
+- [Nextcloud Core/ocs API](https://apis.io/apis/nextcloud/nextcloud-core-ocs-api/) — If you are here because you can't extend the OCSController class, you got the wrong one. Please use {@see \OCP\AppFramework\OCSController}!
+- [Nextcloud Core/preview API](https://apis.io/apis/nextcloud/nextcloud-core-preview-api/) — The core/preview API from Nextcloud, for core/preview.
+- [Nextcloud Core/profile API](https://apis.io/apis/nextcloud/nextcloud-core-profile-api-api/) — The core/profile_api API from Nextcloud, for core/profile_api.
+- [Nextcloud Core/reference API](https://apis.io/apis/nextcloud/nextcloud-core-reference-api-api/) — The core/reference_api API from Nextcloud, for core/reference_api.
+- [Nextcloud Core/reference API](https://apis.io/apis/nextcloud/nextcloud-core-reference-api/) — The core/reference API from Nextcloud, for core/reference.
+- [Nextcloud Core/task Processing API](https://apis.io/apis/nextcloud/nextcloud-core-task-processing-api-api/) — The core/task_processing_api API from Nextcloud, for core/task_processing_api.
+- [Nextcloud Core/teams API](https://apis.io/apis/nextcloud/nextcloud-core-teams-api-api/) — The core/teams_api API from Nextcloud, for core/teams_api.
+- [Nextcloud Core/text Processing API](https://apis.io/apis/nextcloud/nextcloud-core-text-processing-api-api/) — The core/text_processing_api API from Nextcloud, for core/text_processing_api.
+- [Nextcloud Core/text To Image API](https://apis.io/apis/nextcloud/nextcloud-core-text-to-image-api-api/) — The core/text_to_image_api API from Nextcloud, for core/text_to_image_api.
+- [Nextcloud Core/translation API](https://apis.io/apis/nextcloud/nextcloud-core-translation-api-api/) — The core/translation_api API from Nextcloud, for core/translation_api.
+- [Nextcloud Core/two Factor API](https://apis.io/apis/nextcloud/nextcloud-core-two-factor-api-api/) — The core/two_factor_api API from Nextcloud, for core/two_factor_api.
+- [Nextcloud Core/unified Search API](https://apis.io/apis/nextcloud/nextcloud-core-unified-search-api/) — The core/unified_search API from Nextcloud, for core/unified_search.
+- [Nextcloud Core/wipe API](https://apis.io/apis/nextcloud/nextcloud-core-wipe-api/) — The core/wipe API from Nextcloud, for core/wipe.
+- [Nextcloud Dashboard/dashboard API](https://apis.io/apis/nextcloud/nextcloud-dashboard-dashboard-api-api/) — The dashboard/dashboard_api API from Nextcloud, for dashboard/dashboard_api.
+- [Nextcloud Dav/calendar Export API](https://apis.io/apis/nextcloud/nextcloud-dav-calendar-export-api/) — The dav/calendar_export API from Nextcloud, for dav/calendar_export.
+- [Nextcloud Dav/calendar Import API](https://apis.io/apis/nextcloud/nextcloud-dav-calendar-import-api/) — The dav/calendar_import API from Nextcloud, for dav/calendar_import.
+- [Nextcloud Dav/contacts Import API](https://apis.io/apis/nextcloud/nextcloud-dav-contacts-import-api/) — The dav/contacts_import API from Nextcloud, for dav/contacts_import.
+- [Nextcloud Dav/direct API](https://apis.io/apis/nextcloud/nextcloud-dav-direct-api/) — The dav/direct API from Nextcloud, for dav/direct.
+- [Nextcloud Dav/federated Calendar API](https://apis.io/apis/nextcloud/nextcloud-dav-federated-calendar-api/) — The dav/federated_calendar API from Nextcloud, for dav/federated_calendar.
+- [Nextcloud Dav/out Of Office API](https://apis.io/apis/nextcloud/nextcloud-dav-out-of-office-api/) — The dav/out_of_office API from Nextcloud, for dav/out_of_office.
+- [Nextcloud Dav/upcoming Events API](https://apis.io/apis/nextcloud/nextcloud-dav-upcoming-events-api/) — The dav/upcoming_events API from Nextcloud, for dav/upcoming_events.
+- [Nextcloud Federatedfilesharing/mount Public Link API](https://apis.io/apis/nextcloud/nextcloud-federatedfilesharing-mount-public-link-api/) — Class MountPublicLinkController convert public links to federated shares
+- [Nextcloud Federatedfilesharing/request Handler API](https://apis.io/apis/nextcloud/nextcloud-federatedfilesharing-request-handler-api/) — The federatedfilesharing/request_handler API from Nextcloud, for federatedfilesharing/request_handler.
+- [Nextcloud Federation/ocs Authapi API](https://apis.io/apis/nextcloud/nextcloud-federation-ocs-authapi-api/) — Class OCSAuthAPI OCS API end-points to exchange shared secret between two connected Nextclouds
+- [Nextcloud Federation/settings API](https://apis.io/apis/nextcloud/nextcloud-federation-settings-api/) — The federation/settings API from Nextcloud, for federation/settings.
+- [Nextcloud Files/api API](https://apis.io/apis/nextcloud/nextcloud-files-api-api/) — The files/api API from Nextcloud, for files/api.
+- [Nextcloud Files/conversion API](https://apis.io/apis/nextcloud/nextcloud-files-conversion-api-api/) — The files/conversion_api API from Nextcloud, for files/conversion_api.
+- [Nextcloud Files/direct Editing API](https://apis.io/apis/nextcloud/nextcloud-files-direct-editing-api/) — The files/direct_editing API from Nextcloud, for files/direct_editing.
+- [Nextcloud Files External/api API](https://apis.io/apis/nextcloud/nextcloud-files-external-api-api/) — The files_external/api API from Nextcloud, for files_external/api.
+- [Nextcloud Files/open Local Editor API](https://apis.io/apis/nextcloud/nextcloud-files-open-local-editor-api/) — The files/open_local_editor API from Nextcloud, for files/open_local_editor.
+- [Nextcloud Files/opened API](https://apis.io/apis/nextcloud/nextcloud-files-opened-api/) — The files/opened API from Nextcloud, for files/opened.
+- [Nextcloud Files Reminders/api API](https://apis.io/apis/nextcloud/nextcloud-files-reminders-api-api/) — The files_reminders/api API from Nextcloud, for files_reminders/api.
+- [Nextcloud Files Sharing/deleted Shareapi API](https://apis.io/apis/nextcloud/nextcloud-files-sharing-deleted-shareapi-api/) — The files_sharing/deleted_shareapi API from Nextcloud, for files_sharing/deleted_shareapi.
+- [Nextcloud Files Sharing/public Preview API](https://apis.io/apis/nextcloud/nextcloud-files-sharing-public-preview-api/) — The files_sharing/public_preview API from Nextcloud, for files_sharing/public_preview.
+- [Nextcloud Files Sharing/remote API](https://apis.io/apis/nextcloud/nextcloud-files-sharing-remote-api/) — The files_sharing/remote API from Nextcloud, for files_sharing/remote.
+- [Nextcloud Files Sharing/share Info API](https://apis.io/apis/nextcloud/nextcloud-files-sharing-share-info-api/) — The files_sharing/share_info API from Nextcloud, for files_sharing/share_info.
+- [Nextcloud Files Sharing/shareapi API](https://apis.io/apis/nextcloud/nextcloud-files-sharing-shareapi-api/) — The files_sharing/shareapi API from Nextcloud, for files_sharing/shareapi.
+- [Nextcloud Files Sharing/shareesapi API](https://apis.io/apis/nextcloud/nextcloud-files-sharing-shareesapi-api/) — The files_sharing/shareesapi API from Nextcloud, for files_sharing/shareesapi.
+- [Nextcloud Files/template API](https://apis.io/apis/nextcloud/nextcloud-files-template-api/) — The files/template API from Nextcloud, for files/template.
+- [Nextcloud Files/transfer Ownership API](https://apis.io/apis/nextcloud/nextcloud-files-transfer-ownership-api/) — The files/transfer_ownership API from Nextcloud, for files/transfer_ownership.
+- [Nextcloud Files Trashbin/preview API](https://apis.io/apis/nextcloud/nextcloud-files-trashbin-preview-api/) — The files_trashbin/preview API from Nextcloud, for files_trashbin/preview.
+- [Nextcloud Files Versions/preview API](https://apis.io/apis/nextcloud/nextcloud-files-versions-preview-api/) — The files_versions/preview API from Nextcloud, for files_versions/preview.
+- [Nextcloud Oauth2/login Redirector API](https://apis.io/apis/nextcloud/nextcloud-oauth2-login-redirector-api/) — The oauth2/login_redirector API from Nextcloud, for oauth2/login_redirector.
+- [Nextcloud Oauth2/oauth API](https://apis.io/apis/nextcloud/nextcloud-oauth2-oauth-api-api/) — The oauth2/oauth_api API from Nextcloud, for oauth2/oauth_api.
+- [Nextcloud Profile/profile API](https://apis.io/apis/nextcloud/nextcloud-profile-profile-api-api/) — The profile/profile_api API from Nextcloud, for profile/profile_api.
+- [Nextcloud Provisioning Api/app Config API](https://apis.io/apis/nextcloud/nextcloud-provisioning-api-app-config-api/) — The provisioning_api/app_config API from Nextcloud, for provisioning_api/app_config.
+- [Nextcloud Provisioning Api/apps API](https://apis.io/apis/nextcloud/nextcloud-provisioning-api-apps-api/) — The provisioning_api/apps API from Nextcloud, for provisioning_api/apps.
+- [Nextcloud Provisioning Api/groups API](https://apis.io/apis/nextcloud/nextcloud-provisioning-api-groups-api/) — The provisioning_api/groups API from Nextcloud, for provisioning_api/groups.
+- [Nextcloud Provisioning Api/preferences API](https://apis.io/apis/nextcloud/nextcloud-provisioning-api-preferences-api/) — The provisioning_api/preferences API from Nextcloud, for provisioning_api/preferences.
+- [Nextcloud Provisioning Api/users API](https://apis.io/apis/nextcloud/nextcloud-provisioning-api-users-api/) — The provisioning_api/users API from Nextcloud, for provisioning_api/users.
+- [Nextcloud Settings/declarative Settings API](https://apis.io/apis/nextcloud/nextcloud-settings-declarative-settings-api/) — The settings/declarative_settings API from Nextcloud, for settings/declarative_settings.
+- [Nextcloud Settings/log Settings API](https://apis.io/apis/nextcloud/nextcloud-settings-log-settings-api/) — The settings/log_settings API from Nextcloud, for settings/log_settings.
+- [Nextcloud Sharing/api V1 API](https://apis.io/apis/nextcloud/nextcloud-sharing-api-v1-api/) — The sharing/api_v1 API from Nextcloud, for sharing/api_v1.
+- [Nextcloud Theming/icon API](https://apis.io/apis/nextcloud/nextcloud-theming-icon-api/) — The theming/icon API from Nextcloud, for theming/icon.
+- [Nextcloud Theming/theming API](https://apis.io/apis/nextcloud/nextcloud-theming-theming-api/) — Class ThemingController handle ajax requests to update the theme
+- [Nextcloud Theming/user Theme API](https://apis.io/apis/nextcloud/nextcloud-theming-user-theme-api/) — The theming/user_theme API from Nextcloud, for theming/user_theme.
+- [Nextcloud Updatenotification/api API](https://apis.io/apis/nextcloud/nextcloud-updatenotification-api-api/) — The updatenotification/api API from Nextcloud, for updatenotification/api.
+- [Nextcloud User Ldap/configapi API](https://apis.io/apis/nextcloud/nextcloud-user-ldap-configapi-api/) — The user_ldap/configapi API from Nextcloud, for user_ldap/configapi.
+- [Nextcloud User Ldap/wizard API](https://apis.io/apis/nextcloud/nextcloud-user-ldap-wizard-api/) — The user_ldap/wizard API from Nextcloud, for user_ldap/wizard.
+- [Nextcloud User Status/heartbeat API](https://apis.io/apis/nextcloud/nextcloud-user-status-heartbeat-api/) — The user_status/heartbeat API from Nextcloud, for user_status/heartbeat.
+- [Nextcloud User Status/predefined Status API](https://apis.io/apis/nextcloud/nextcloud-user-status-predefined-status-api/) — The user_status/predefined_status API from Nextcloud, for user_status/predefined_status.
+- [Nextcloud User Status/statuses API](https://apis.io/apis/nextcloud/nextcloud-user-status-statuses-api/) — The user_status/statuses API from Nextcloud, for user_status/statuses.
+- [Nextcloud User Status/user Status API](https://apis.io/apis/nextcloud/nextcloud-user-status-user-status-api/) — The user_status/user_status API from Nextcloud, for user_status/user_status.
+- [Nextcloud Viewer/config API](https://apis.io/apis/nextcloud/nextcloud-viewer-config-api/) — The viewer/config API from Nextcloud, for viewer/config.
+- [Nextcloud Weather Status/weather Status API](https://apis.io/apis/nextcloud/nextcloud-weather-status-weather-status-api/) — The weather_status/weather_status API from Nextcloud, for weather_status/weather_status.
+- [Nextcloud Webhook Listeners/webhooks API](https://apis.io/apis/nextcloud/nextcloud-webhook-listeners-webhooks-api/) — The webhook_listeners/webhooks API from Nextcloud, for webhook_listeners/webhooks.
+- [Nextcloud Workflowengine/global Workflows API](https://apis.io/apis/nextcloud/nextcloud-workflowengine-global-workflows-api/) — The workflowengine/global_workflows API from Nextcloud, for workflowengine/global_workflows.
+- [Nextcloud Workflowengine/user Workflows API](https://apis.io/apis/nextcloud/nextcloud-workflowengine-user-workflows-api/) — The workflowengine/user_workflows API from Nextcloud, for workflowengine/user_workflows.
 
 ### Published properties
 
@@ -91,6 +173,24 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Nextcloud Agentic Access](https://apis.io/agentic-access/nextcloud/nextcloud-agentic-access/)
 
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [CoreTaskProcessingTaskType](https://apis.io/schemas/nextcloud/nextcloud-core-task-processing-task-type/)
+- [FilesSharingCapabilities](https://apis.io/schemas/nextcloud/nextcloud-files-sharing-capabilities/)
+- [FilesSharingShare](https://apis.io/schemas/nextcloud/nextcloud-files-sharing-share/)
+- [FilesSharingShareesSearchResult](https://apis.io/schemas/nextcloud/nextcloud-files-sharing-sharees-search-result/)
+- [OcsEnvelope](https://apis.io/schemas/nextcloud/nextcloud-ocs-envelope/)
+- [ProvisioningApiUserDetails](https://apis.io/schemas/nextcloud/nextcloud-provisioning-api-user-details/)
+- [ThemingPublicCapabilities](https://apis.io/schemas/nextcloud/nextcloud-theming-public-capabilities/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nextcloud Context](https://apis.io/jsonld/nextcloud/nextcloud-context/)
+
 #### Collections (5)
 
 Postman and Open Collection request collections.
@@ -101,6 +201,21 @@ Postman and Open Collection request collections.
 - [Nextcloud OCS Autocomplete DAV API](https://apis.io/collections/nextcloud/open-nextcloud-dav-api/)
 - [Nextcloud OCS Autocomplete Users API](https://apis.io/collections/nextcloud/open-nextcloud-users-api/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Nextcloud Autocomplete Api Phrasing Overlay](https://apis.io/overlays/nextcloud/nextcloud-autocomplete-api-phrasing-overlay/)
+- [Nextcloud Capabilities Api Phrasing Overlay](https://apis.io/overlays/nextcloud/nextcloud-capabilities-api-phrasing-overlay/)
+- [Nextcloud Dav Api Phrasing Overlay](https://apis.io/overlays/nextcloud/nextcloud-dav-api-phrasing-overlay/)
+- [Nextcloud Users Api Phrasing Overlay](https://apis.io/overlays/nextcloud/nextcloud-users-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Nextcloud API Rules](https://apis.io/rules/nextcloud/nextcloud-rules/)
+
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -110,31 +225,43 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Nextcloud Trust Center](https://apis.io/security/nextcloud/nextcloud-trust-center/)
 - [Nextcloud Vulnerability Disclosure](https://apis.io/security/nextcloud/nextcloud-vulnerability-disclosure/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Nextcloud Plans Pricing](https://apis.io/plans/nextcloud/nextcloud-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://nextcloud.com)
 - [Documentation](https://docs.nextcloud.com)
+- [Getting started](https://github.com/discourse/discourse-mcp#quick-start-release)
 - [Pricing](https://nextcloud.com/pricing/)
 - [Support](https://nextcloud.com/support/)
+- [Changelog](https://nextcloud.com/changelog/)
 - [Blog](https://nextcloud.com/blog/)
+- [Security](https://nextcloud.com/security/)
+- [Compliance](https://nextcloud.com/compliance/)
+- [Privacy policy](https://nextcloud.com/privacy/)
 - [GitHub](https://github.com/nextcloud)
+- [Status](https://status.nextcloud.com/)
 
 ## API Evangelist rating
 
-**Kin Score 29.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 42.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Contract quality | 48.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 31.6 |
+| Access clarity | 29.8 |
 
-**Agent readiness 17.3** — agent-aware
+**Agent readiness 18.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -157,6 +284,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
