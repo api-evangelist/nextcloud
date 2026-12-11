@@ -173,17 +173,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Nextcloud Agentic Access](https://apis.io/agentic-access/nextcloud/nextcloud-agentic-access/)
 
-#### JSON Schema (7)
+#### JSON Schema (60)
 
 The data models the API reads and writes.
 
+- [CloudFederationApiAddShare](https://apis.io/schemas/nextcloud/nextcloud-cloud-federation-api-add-share/)
+- [CoreAutocompleteResult](https://apis.io/schemas/nextcloud/nextcloud-core-autocomplete-result/)
+- [CoreCollection](https://apis.io/schemas/nextcloud/nextcloud-core-collection/)
+- [CoreContactsAction](https://apis.io/schemas/nextcloud/nextcloud-core-contacts-action/)
+- [CoreLoginFlowV2](https://apis.io/schemas/nextcloud/nextcloud-core-login-flow-v2/)
+- [CoreLoginFlowV2Credentials](https://apis.io/schemas/nextcloud/nextcloud-core-login-flow-v2-credentials/)
+- [CoreNavigationEntry](https://apis.io/schemas/nextcloud/nextcloud-core-navigation-entry/)
+- [CoreNavigationSettingsEntry](https://apis.io/schemas/nextcloud/nextcloud-core-navigation-settings-entry/)
+- [CoreProfileData](https://apis.io/schemas/nextcloud/nextcloud-core-profile-data/)
+- [CoreReference](https://apis.io/schemas/nextcloud/nextcloud-core-reference/)
+- [CoreReferenceProvider](https://apis.io/schemas/nextcloud/nextcloud-core-reference-provider/)
+- [CoreStatus](https://apis.io/schemas/nextcloud/nextcloud-core-status/)
 - [CoreTaskProcessingTaskType](https://apis.io/schemas/nextcloud/nextcloud-core-task-processing-task-type/)
-- [FilesSharingCapabilities](https://apis.io/schemas/nextcloud/nextcloud-files-sharing-capabilities/)
-- [FilesSharingShare](https://apis.io/schemas/nextcloud/nextcloud-files-sharing-share/)
-- [FilesSharingShareesSearchResult](https://apis.io/schemas/nextcloud/nextcloud-files-sharing-sharees-search-result/)
-- [OcsEnvelope](https://apis.io/schemas/nextcloud/nextcloud-ocs-envelope/)
-- [ProvisioningApiUserDetails](https://apis.io/schemas/nextcloud/nextcloud-provisioning-api-user-details/)
-- [ThemingPublicCapabilities](https://apis.io/schemas/nextcloud/nextcloud-theming-public-capabilities/)
+- [CoreTeamResource](https://apis.io/schemas/nextcloud/nextcloud-core-team-resource/)
+- [CoreTeamWithResources](https://apis.io/schemas/nextcloud/nextcloud-core-team-with-resources/)
+- [CoreTextProcessingTask](https://apis.io/schemas/nextcloud/nextcloud-core-text-processing-task/)
+- [CoreTextToImageTask](https://apis.io/schemas/nextcloud/nextcloud-core-text-to-image-task/)
+- [CoreUnifiedSearchProvider](https://apis.io/schemas/nextcloud/nextcloud-core-unified-search-provider/)
+- [CoreUnifiedSearchResult](https://apis.io/schemas/nextcloud/nextcloud-core-unified-search-result/)
+- [DashboardWidget](https://apis.io/schemas/nextcloud/nextcloud-dashboard-widget/)
+- [DashboardWidgetItem](https://apis.io/schemas/nextcloud/nextcloud-dashboard-widget-item/)
+- [DashboardWidgetItems](https://apis.io/schemas/nextcloud/nextcloud-dashboard-widget-items/)
+- [DavCurrentOutOfOfficeData](https://apis.io/schemas/nextcloud/nextcloud-dav-current-out-of-office-data/)
+- [DavOutOfOfficeData](https://apis.io/schemas/nextcloud/nextcloud-dav-out-of-office-data/)
+- [DavPendingFederatedCalendar](https://apis.io/schemas/nextcloud/nextcloud-dav-pending-federated-calendar/)
+- …and 35 more published on APIs.io
 
 #### JSON-LD (1)
 
